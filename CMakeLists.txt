@@ -156,10 +156,9 @@ target_link_libraries(sasl_gs2 PRIVATE
 # plugin symlinks
 #
 
+# Both plugins are installed in sasl2. Only the versioned GSSAPI plugin needs
+# an alias. CRAM already has its final name.
 InstallSymlink("libgssapiv2.2.0.18.so" "${CMAKE_INSTALL_PREFIX}/libexec/darling/usr/lib/sasl2/libgssapiv2.2.so")
-InstallSymlink("../libgssapiv2.2.so" "${CMAKE_INSTALL_PREFIX}/libexec/darling/usr/lib/sasl2/libgssapiv2.2.so")
-
-InstallSymlink("../libcrammd5.2.so" "${CMAKE_INSTALL_PREFIX}/libexec/darling/usr/lib/sasl2/libcrammd5.2.so")
 
 #InstallSymlink("../srp.so" "${CMAKE_INSTALL_PREFIX}/libexec/darling/usr/lib/sasl2/srp.so")
 
